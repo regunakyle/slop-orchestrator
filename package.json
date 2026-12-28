@@ -1,0 +1,26 @@
+{
+  "name": "slop-orchestrator",
+  "scripts": {
+    "dev": "bun run --hot src/index.ts",
+    "start": "bun run src/index.ts",
+    "test": "bun test",
+    "schema:generate": "bun run scripts/generate-webhook-schema.ts"
+  },
+  "dependencies": {
+    "@ovis/sdk": "workspace:*",
+    "ajv": "8.21.0",
+    "hono": "^5.0.0"
+  },
+  "devDependencies": {
+    "@hono/cli": "^1.0.0",
+    "@octokit/openapi-webhooks": "^12.2.1",
+    "@types/bun": "latest",
+    "ajv-formats": "^3.0.1"
+  },
+  "workspaces": [
+    "vendor/ovis/packages/crypto",
+    "vendor/ovis/packages/protocol",
+    "vendor/ovis/packages/hc",
+    "vendor/ovis/packages/sdk"
+  ]
+}

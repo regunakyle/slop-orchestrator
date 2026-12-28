@@ -1,0 +1,3 @@
+[submodule "vendor/ovis"]
+	path = vendor/ovis
+	url = https://github.com/ovis-sh/ovis
